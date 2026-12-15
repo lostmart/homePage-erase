@@ -13,8 +13,36 @@ a {
   color: inherit;
 }
 
+.home-header {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px;
+  width: 100%;
+}
+
 .home-header ul {
   display: flex;
   gap: 4px;
   list-style: none;
+}
+
+.hero-section {
+  padding: 30px;
+  text-align: center;
+}
+
+.hero-section h2 {
+  margin: 16px;
+}
+
+.hero-section p {
+  margin: 6px;
+}
+
+.hero-section button {
+  padding: 16px 104px;
+  border: none;
+  margin-top: 20px;
+  border-radius: 4px;
+  cursor: pointer;
 }
