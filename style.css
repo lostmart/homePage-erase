@@ -3,3 +3,18 @@
   padding: 0;
   box-sizing: border-box;
 }
+
+body {
+  color: red;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.home-header ul {
+  display: flex;
+  gap: 4px;
+  list-style: none;
+}
